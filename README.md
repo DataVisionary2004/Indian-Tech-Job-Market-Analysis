@@ -1,21 +1,19 @@
-# Indian-Tech-Job-Market-Analysis
-Excel-based analysis of 23,201 Indian tech job listings, featuring an interactive dashboard of job roles, locations, skills, experience levels, and salary disclosure.
 # 📊 Indian Tech Job Market Intelligence Dashboard
 
 ## 📌 Project Overview
-Analyzed 23,201 Indian technology job listings using Microsoft Excel to identify hiring trends, skill requirements, experience levels, and salary disclosure patterns.
+Analyzed 23,201 Indian technology job listings using Microsoft Excel to explore hiring trends, required skills, experience levels, and salary disclosure.
 
 ## 🛠️ Tools Used
 - Microsoft Excel
 - PivotTables
 - PivotCharts
-- COUNTIF and COUNTBLANK
+- COUNTIF and COUNTBLANK formulas
 - Data Visualization
 
 ## 📊 Dashboard Features
-1. Job Listings by Role
-2. Job Listings by City
-3. Most In-Demand Technical Skills
+1. Jobs by Role
+2. Jobs by City
+3. Skills Demand Analysis
 4. Experience Level Analysis
 5. Salary Disclosure Analysis
 
@@ -35,6 +33,6 @@ Analyzed 23,201 Indian technology job listings using Microsoft Excel to identify
 Indian_Tech_Job_Market_Project.xlsx
 
 ## 🎯 Conclusion
-This project demonstrates data analysis, PivotTable creation, data visualization, and dashboard development using Excel.
+This project demonstrates data analysis, Excel PivotTables, data visualization, and dashboard development.
 
-The findings describe the analyzed dataset rather than current live job vacancies.
+The findings describe the analyzed dataset, not current live job vacancies.
